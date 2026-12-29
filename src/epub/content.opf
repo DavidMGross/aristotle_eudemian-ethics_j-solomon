@@ -25,7 +25,6 @@
 		<meta property="schema:accessibilityFeature">unlocked</meta>
 		<meta property="schema:accessibilityHazard">none</meta>
 		<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.2 Level AA.</meta>
-		<link href="onix.xml" media-type="application/xml" properties="onix" rel="record"/>
 		<dc:title id="title">Eudemian Ethics</dc:title>
 		<meta property="file-as" refines="#title">Eudemian Ethics</meta>
 		<meta property="dcterms:alternative" refines="#title" xml:lang="la">Ethica Eudemia</meta>

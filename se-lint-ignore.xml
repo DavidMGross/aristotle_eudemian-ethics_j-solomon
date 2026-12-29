@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <se-lint-ignore>
+	<file path="colophon.xhtml">
+		<ignore code="t-064">
+			<reason>The painting’s title is conventionally written with a lowercase “’ee”.</reason>
+		</ignore>
+	</file>
 	<file path="endnotes.xhtml">
 		<ignore code="t-057">
 			<reason>Paragraph must start with lowercase letter because the manuscript annotation standard uses initial lowercase letters.</reason>

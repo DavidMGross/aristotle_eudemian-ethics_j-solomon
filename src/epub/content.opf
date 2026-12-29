@@ -35,11 +35,11 @@
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008103325</meta>
 		<meta property="se:subject">Philosophy</meta>
-		<dc:description id="description">One of the primary sources available for the study of Aristotelian ethics.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<meta property="schema:abstract">One of the primary sources available for the study of Aristotelian ethics.</meta>
+		<dc:description>
 			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/aristotle"&gt;Aristotle&lt;/a&gt; considers how we might best live our lives, and how we can know we have the right answer to that question. He determines that there is one goal we are all after, and the best way to achieve that goal is through activity that promotes and enacts human excellences. These excellences are the virtues: characteristic habits of acting in a well-chosen, moderate fashion, between the extremes of excess or deficiency that we are tempted to by the passions.&lt;/p&gt;
 			&lt;p&gt;Aristotle’s &lt;i&gt;Eudemian Ethics&lt;/i&gt; is less well-known today than his &lt;a href="https://standardebooks.org/ebooks/aristotle/nicomachean-ethics/f-h-peters"&gt;&lt;i&gt;Nicomachean Ethics&lt;/i&gt;&lt;/a&gt;. The two works cover the same subject matter, but not quite in the same way. In particular, some of the virtues Aristotle discusses in this work are neglected in the &lt;i&gt;Nicomachean Ethics&lt;/i&gt;, and his discussion of how what we would today call “moral luck” affects ethical evaluation is absent in that work. Readers who are interested in Aristotelian ethics can get a “stereoscopic” view by viewing the subject through both the Eudemian and Nicomachean lenses.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://archive.org/details/works0009aris</dc:source>
 		<meta property="se:word-count">WORD_COUNT</meta>
